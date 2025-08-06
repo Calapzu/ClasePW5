@@ -1,10 +1,10 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-#container{
+#container {
     width: 100vw;
     height: 100vh;
     background-color: red;
@@ -12,34 +12,47 @@
 
     grid-template-rows: 1fr 2fr 1fr;
     grid-template-columns: 2fr 2fr 1fr;
-    grid-template-areas: 
-    "header header header"
-    "nav main aside"
-    "footer footer aside";
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer aside";
 }
 
-header{
+header {
     grid-area: header;
     background-color: aquamarine;
 }
 
-nav{
+nav {
     grid-area: nav;
     background-color: beige;
 }
 
-main{
+main {
     grid-area: main;
     background-color: aqua;
 }
 
-aside{
+aside {
     grid-area: aside;
     background-color: blueviolet;
 }
 
-footer{
+footer {
     grid-area: footer;
     background-color: bisque;
 }
 
+@media (max-width: 768px) {
+    #container {
+        
+
+        grid-template-rows: 1fr 2fr 1fr 1fr;
+        grid-template-columns: 2fr 2fr ;
+        grid-template-areas:
+            "header header"
+            "nav main "
+            "footer footer "
+            "aside aside";
+    }
+}
